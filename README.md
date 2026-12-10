@@ -8,7 +8,7 @@
 
 ## 在线看
 
-<https://hwescon.github.io/astral-noel/>
+<https://gsondev2.github.io/ASTRAL-NOEL/>
 
 ## 下载
 
